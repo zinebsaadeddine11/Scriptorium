@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signets - Scriptorium</title>
+    <link rel="stylesheet" href="../CSS/Home.css">
+    <link rel="stylesheet" href="../CSS/signets.css">
+</head>
+<body>
+
+<div class="app"> <aside class="left-sidebar card">
+        <div class="brand">
+            <div class="logo"><img src="/Scriptorium_Frontend/assets/logo.png" alt="Logo"></div>
+            <div class="brand-title">
+                <h1>Scriptorium</h1>
+                <p>Connect • Share • Build</p>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="./Home.html">🏠 Home</a>
+            <a href="./notifications.html">🔔 Notifications</a>
+            <a href="signets.html" class="active">🔖 Signets</a>
+            <a href="./Profile.html">👤 Profile</a>
+            <a href="./Settings.html">⚙️ Paramètres</a>
+        </nav>
+        <button class="btn-primary" onclick=redirectHome()>↩︎ Retour</button>
+    </aside>
+
+    <main class="content"> <div class="content-header">
+            <h2>📌 Vos posts enregistrés</h2>
+            <button id="theme-toggle" class="theme-icon">🌙</button>
+        </div>
+        
+        <div id="bookmarks-container">
+            </div>
+    </main>
+
+    <aside class="right-sidebar">
+        <div class="trending">
+            <h3>Statistiques</h3>
+            <div class="trend-item">
+                <div class="trend-category">Total</div>
+                <div class="trend-title">Signets enregistrés</div>
+                <div id="bookmark-count" class="trend-posts">0 posts</div>
+            </div>
+        </div>
+    </aside>
+
+</div>
+
+<script src="../Controller/signets.js"></script>
+<script src="../Controller/theme.js"></script>
+</body>
+</html>

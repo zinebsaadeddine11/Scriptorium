@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auth | Scriptorium</title>
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="../CSS/login.css">
+</head>
+
+<body class="min-h-screen flex items-center justify-center bg-mesh">
+
+<div class="max-w-5xl w-full grid grid-cols-1 md:grid-cols-2 gap-10 px-6">
+
+  <!-- Left -->
+  <div class="flex flex-col justify-center">
+    <h1 class="text-5xl font-extrabold mb-6">
+      Welcome to <span class="text-cyan-500">Scriptorium</span>
+    </h1>
+    <p class="text-gray-600 text-lg mb-8">
+      Join a modern IT community where developers learn, share, and build together.
+    </p>
+    <ul class="space-y-3 text-gray-700">
+      <li>🚀 Tech Events & Workshops</li>
+      <li>💻 Real-world Projects</li>
+      <li>🤝 Developer Networking</li>
+    </ul>
+  </div>
+
+  <!-- Right -->
+  <div class="glass rounded-3xl p-10 shadow-xl relative">
+
+    <!-- Switch -->
+    <div class="flex justify-center mb-8">
+      <label class="flex bg-gray-100 rounded-full p-1 cursor-pointer">
+        <input id="toggle" type="checkbox" class="hidden">
+        <span class="px-6 py-2 rounded-full font-bold transition bg-cyan-400 text-white" id="showLogin">Sign In</span>
+        <span class="px-6 py-2 rounded-full font-bold text-gray-500"  id="showRegister">Sign Up</span>
+      </label>
+    </div>
+
+    <!-- Sign In -->
+    <div class="signin"  style="display: block;">
+      <h2 class="text-3xl font-extrabold mb-2">Sign In</h2>
+      <p class="text-gray-600 mb-6">Access your account</p>
+
+      <form class="space-y-5">
+        <input id="email" type="email" placeholder="Email"
+          class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-cyan-400 outline-none">
+
+        <input id="password" type="password" placeholder="Password"
+          class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-cyan-400 outline-none">
+
+          <p id="result"></p>
+
+        <button type="button" id="logBtn"class="w-full py-4 bg-cyan-400 text-white font-bold rounded-xl hover:bg-cyan-500 transition">
+          Login
+        </button>
+      </form>
+    </div>
+
+    <!-- Sign Up -->
+    <div class="signup" style="display: none;">
+      <h2 class="text-3xl font-extrabold mb-2">Create Account</h2>
+      <p class="text-gray-600 mb-6">Start your journey</p>
+
+      <form class="space-y-5">
+        <input id="name" type="text" placeholder="Username"
+          class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-cyan-400 outline-none">
+
+        <input id="mail" type="email" placeholder="Email"
+          class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-cyan-400 outline-none">
+
+        <input id="pass" type="password" placeholder="Password"
+          class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-cyan-400 outline-none">
+        <p id="result2"></p>
+        <button type="button" id="signUpBtn" class="w-full py-4 bg-cyan-400 text-white font-bold rounded-xl hover:bg-cyan-500 transition">
+          Sign Up
+        </button>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+<!-- JS -->
+<script src="../Controller/login.js"></script>
+</body>
+</html>

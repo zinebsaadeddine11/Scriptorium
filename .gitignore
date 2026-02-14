@@ -1,0 +1,10 @@
+node_modules/
+Scriptorium_Backend/node_modules/
+Scriptorium_Frontend/node_modules/
+.env
+Scriptorium_Backend/.env
+Scriptorium_Frontend/.env
+Scriptorium_Backend/dist/
+Scriptorium_Frontend/dist/
+Scriptorium_Frontend/build/
+*.log

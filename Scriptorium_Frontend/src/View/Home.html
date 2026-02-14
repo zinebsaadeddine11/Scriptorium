@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/Home.css">
+    <title>Scriptorium</title>
+</head>
+<body>
+    <div class="app">
+        <aside class="left-sidebar card">
+            <div class="brand">
+                <div class="logo">
+                    <img src="/Scriptorium_Frontend/assets/logo.png" alt="Logo" />
+                </div>
+                <div class="brand-title">
+                    <h1>Scriptorium</h1>
+                    <p>Connect • Share • Build</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <a onclick="redirectHome()">🏡 Accueil</a>
+                <a href="./notifications.html">🔔 Notifications</a>
+                <a href="./signets.html">🔖 Signets</a>
+                <a href="Profile.html">👤 Profil</a>
+                <a href="./Settings.html">⚙️ Paramètres</a>
+                <a href="./login.html">🚪 Déconnexion</a>
+            </nav>
+            <button class="btn-primary" onclick=goToCreatePost()>+ Post</button>
+        </aside>
+
+        <div class="content">
+            <div class="content-header">
+                <h2>Home</h2>
+                <button id="theme-toggle" class="theme-icon">🌙</button>
+            </div>
+
+            <div class="search-container">
+                <div class="search-bar">
+                    <span class="search-icon">🔍</span>
+                    <input id="searchInput" type="text" placeholder="Search posts, users...">
+                </div>
+            </div>
+
+            <div class="create-post-box">
+                <div class="create-header">
+                    <textarea id="postInput" placeholder="Partagez vos idées sur l'IT..."></textarea>
+                </div>
+                <div class="create-footer">
+                    <div></div>
+                    <button id="publierBtn" class="post-btn-small">Publier</button>
+                </div>
+            </div>
+
+            <div id="posts-container">
+                </div>
+        </div>
+
+        <div class="right-sidebar">
+            <div class="trending">
+                <h3>Tendances pour vous</h3>
+                <div class="trend-item">
+                    <div class="trend-category">Technologie • Trending</div>
+                    <div class="trend-title">#WebDevelopment</div>
+                    <div class="trend-posts">12.5K posts</div>
+                </div>
+                <div class="trend-item">
+                    <div class="trend-category">Programming • Trending</div>
+                    <div class="trend-title">#JavaScript</div>
+                    <div class="trend-posts">8.2K posts</div>
+                </div>
+                <div class="trend-item">
+                    <div class="trend-category">Design • Trending</div>
+                    <div class="trend-title">#UIDesign</div>
+                    <div class="trend-posts">5.8K posts</div>
+                </div>
+            </div>
+
+            <div class="suggestions">
+                <h3>Suggestions pour vous</h3>
+                <div id="suggestions-list">
+                    <p style="padding: 10px; color: gray; font-size: 0.9em;">Recherche de profils...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="commentModal" class="comment-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Commentaires</h3>
+                <span class="close-modal">&times;</span>
+            </div>
+            <hr>
+            <div id="commentsList" class="comments-list">
+                <p style="text-align:center; color:gray;">Aucun commentaire pour le moment.</p>
+            </div>
+            <div class="modal-footer">
+                <textarea id="newCommentInput" placeholder="Écrivez un commentaire..."></textarea>
+                <button id="submitComment" class="post-btn-small">Répondre</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../Controller/Home.js"></script>
+    <script src="../Controller/theme.js"></script>
+</body>
+</html>

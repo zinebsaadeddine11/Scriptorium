@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil | Scriptorium</title>
+    <link rel="stylesheet" href="../CSS/Home.css">
+    <link rel="stylesheet" href="../CSS/Profile.css">
+</head>
+<body>
+<div class="app">
+    <aside class="left-sidebar card">
+        <div class="brand">
+            <div class="logo"><img src="/Scriptorium_Frontend/assets/logo.png" alt="Logo" /></div>
+            <div class="brand-title">
+                <h1>Scriptorium</h1>
+                <p>Connect • Share • Build</p>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="./Home.html">🏡 Accueil</a>
+            <a href="./notifications.html">🔔 Notifications</a>
+            <a href="./signets.html">📌 Signets</a>
+            <a href="./Profile.html" class="active">👤 Profil</a>
+            <a href="./Settings.html">⚙️ Paramètres</a>
+            <a href="./login.html">🚪 Déconnexion</a>
+        </nav>
+        <button class="btn-primary" onclick=redirectHome()>↩︎ Retour</button>
+    </aside>
+
+    <main class="content">
+            <div class="content-header">
+
+        <h2>Profil</h2>
+
+        <button id="theme-toggle" class="theme-icon">🌙</button>
+
+    </div>
+        <section class="profile-header card">
+            <div class="cover-photo">
+                <img src="" alt="Couverture">
+            </div>
+            <div class="profile-main">
+                <div class="profile-photo">
+                    <img src="" alt="Avatar">
+                </div>
+                <button class="btn-outline"  onclick="openEditModal()">Modifier le profil</button>
+            </div>
+            <div class="profile-info">
+                <div class="profile-info-left">
+                    <h2>Utilisateur Développeur</h2>
+                    <p class="username">@user_dev</p>
+                    <p class="bio">Passionné par le développement web et l'architecture logicielle. Bienvenue sur mon Scriptorium !</p>
+                </div>
+                <div class="profile-stats">
+                    <span><strong>156</strong> Abonnés</span>
+                    <span><strong>89</strong> Abonnements</span>
+                </div>
+            </div>
+        </section>
+
+        <nav class="profile-tabs">
+<button class="tab active" onclick="showTab(event, 'posts')">Mes Posts</button>
+<button class="tab" data-tab="likes" onclick="showTab(event,'likes')">Likes</button>
+        </nav>
+
+
+        <div class="tabs-wrapper">
+            <div id="posts-container" class="tab-content active">
+              <div class="empty-state"><p>Aucun post pour le moment.</p></div>
+            </div>
+
+            <div id="likes-container" class="tab-content">
+                <div class="empty-state">
+                    <p>❤️ Vous n'avez pas encore de likes.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+<div id="edit-modal" class="modal-overlay">
+    <div class="modal-card">
+        <div class="modal-header">
+            <h2>Modifier le profil</h2>
+            <button class="close-btn" onclick="closeEditModal()">&times;</button>
+        </div>
+        <div class="cover-photo">
+    <img src="/assets/coverBg.jpg" alt="Couverture">
+    <div class="cover-upload-btn" onclick="document.getElementById('cover-file-input').click()">
+        📷 Changer la couverture
+    </div>
+    <input type="file" id="cover-file-input" style="display: none;" accept="image/*">
+</div>
+        <form id="edit-profile-form">
+            <div class="edit-avatar-section">
+                <div class="avatar-wrapper">
+                    <img src="https://ui-avatars.com/api/?name=User" id="modal-preview" alt="Preview">
+                    <div class="overlay-upload">📷</div>
+                    <input type="file" id="file-input" accept="image/*" style="display: none;">
+                </div>
+                <p>Modifier la photo</p>
+            </div>
+
+            <div class="form-group">
+                <label>Nom complet</label>
+                <input type="text" id="edit-name" placeholder="Votre nom">
+            </div>
+
+            <div class="form-group">
+                <label>Bio</label>
+                <textarea id="edit-bio" rows="3" placeholder="Racontez quelque chose..."></textarea>
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" class="btn-cancel" onclick="closeEditModal()">Annuler</button>
+                <button type="submit" class="btn-save">Enregistrer les modifications</button>
+            </div>
+        </form>
+    </div>
+</div>
+<div id="comment-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-card">
+        <div class="modal-header">
+            <h3>Commentaires</h3>
+            <button class="close-btn" onclick="fermerModalCommentaire()">&times;</button>
+        </div>
+        <div id="comments-list" style="max-height: 300px; overflow-y: auto; margin-bottom: 15px;">
+            </div>
+        <div class="comment-input-area">
+            <textarea id="new-comment-text" placeholder="Écrivez un commentaire..."></textarea>
+            <button class="btn-primary" id="submit-comment-btn">Publier</button>
+        </div>
+    </div>
+</div>
+
+    <script src="../Controller/Profile.js"></script>
+    <script src="../Controller/theme.js"></script>
+
+</body>
+</html>

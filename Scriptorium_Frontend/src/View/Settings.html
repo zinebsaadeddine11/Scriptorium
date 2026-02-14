@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paramètres - Scriptorium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/Settings.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="left-sidebar glass-card">
+            <div class="brand">
+                <div class="logo-circle">
+                    <img src="/Scriptorium_Frontend/assets/logo.png" alt="Logo">
+                </div>
+                <div class="brand-text">
+                    <h1 class="gradient-text">Scriptorium</h1>
+                    <p>Connect • Share • Build</p>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-target="appearance">🎨 Apparence</a>
+                <a href="#" class="nav-item" data-target="account">👤 Compte</a>
+                <a href="#" class="nav-item" data-target="accessibility">♿ Accessibilité</a>
+                <a href="#" class="nav-item" data-target="about">ℹ️ À propos</a>
+            </nav>
+            <button class="Rtrbtn">↩︎ Retour</button>
+        </aside>
+
+        <main class="content">
+            
+            <section id="appearance" class="settings-section active">
+                <h2 class="page-title">Apparence</h2>
+                <div class="glass-card settings-box">
+                    <div class="setting-row">
+                        <div class="info">
+                            <label>Thème de l'interface</label>
+                            <p>Choisissez le mode qui fatigue le moins vos yeux.</p>
+                        </div>
+                        <select class="custom-input">
+                            <option class="option" value="light" selected>☀️ Clair</option>
+                            <option class="option" value="dark">🌙 Sombre</option>
+                            <option class="option" value="auto">✨ Système</option>
+                        </select>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="setting-row">
+                        <div class="info">
+                            <label>Taille de police</label>
+                            <p>Ajustez la lisibilité des textes et articles.</p>
+                        </div>
+                        <select id="font-select" class="custom-input">
+                            <option class="option" value="petite">Petite</option>
+                            <option class="option" value="moyenne" selected>Moyenne</option>
+                            <option class="option" value="grande" >Grande</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <section id="account" class="settings-section">
+                <h2 class="page-title">Compte</h2>
+                <div class="glass-card settings-box">
+                    <div class="setting-row">
+                        <div class="info">
+                            <label>Email</label>
+                            <p>Utilisé pour la connexion et les alertes.</p>
+                        </div>
+                        <input id="email" type="email" class="custom-input" value="user@example.com">
+                    </div>
+                    <div class="divider"></div>
+                    <div class="setting-row">
+                        <div class="info">
+                            <label>Nom d'utilisateur</label>
+                            <p>Votre identifiant public sur Scriptorium.</p>
+                        </div>
+                        <input id="username" type="text" class="custom-input" value="@username">
+                    </div>
+                    <p id="resultMsg"></p>
+                    <button id="saveChangesBtn" class="btn-save">Enregistrer les modifications</button>
+                </div>
+                <h3 class="sub-title" style="margin-top: 30px; margin-bottom: 15px; font-weight: 700; color: var(--text-main);">Sécurité</h3>
+    <div class="glass-card settings-box">
+        <div class="setting-row">
+            <div class="info">
+                <label>Ancien mot de passe</label>
+                <p>Requis pour confirmer le changement.</p>
+            </div>
+            <input id="oldPass" type="password" class="custom-input" placeholder="••••••••">
+        </div>
+        <div class="divider"></div>
+        <div class="setting-row">
+            <div class="info">
+                <label>Nouveau mot de passe</label>
+                <p>Utilisez au moins 8 caractères.</p>
+            </div>
+            <input id="newPass" type="password" class="custom-input" placeholder="Nouveau mot de passe">
+        </div>
+        <p id="result"></p>
+        <button id="MdpBtn" class="btn-action">Mettre à jour le mot de passe</button>
+    </div>
+            </section>
+
+            <section id="accessibility" class="settings-section">
+                <h2 class="page-title">Accessibilité</h2>
+                <div class="glass-card settings-box">
+                    <div class="setting-row">
+                        <div class="info">
+                            <label>Contraste élevé</label>
+                            <p>Améliore la visibilité des textes et des icônes.</p>
+                        </div>
+                        <input id="contrast" type="checkbox">
+                    </div>
+                    <div class="divider"></div>
+                    <div class="setting-row">
+                        <div class="info">
+                            <label>Animations réduites</label>
+                            <p>Désactive les mouvements fluides pour plus de confort.</p>
+                        </div>
+                        <input id="reduce-motion" type="checkbox">
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="settings-section">
+                <h2 class="page-title">À propos</h2>
+                <div class="glass-card settings-box">
+                    <div class="setting-row">
+                        <div class="info">
+                            <label>Version de Scriptorium</label>
+                            <p>Vous utilisez actuellement la version stable la plus récente.</p>
+                        </div>
+                        <span class="badge">v2.4.0-build.2026</span>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="setting-row">
+                        <div class="info">
+                            <label>Mentions Légales</label>
+                            <p>Conditions d'utilisation et politique de données.</p>
+                        </div>
+                        <a href="./consult.html" class="link-blue">Consulter</a>
+                    </div>
+                    <div class="divider"></div>
+                    <div class="setting-row">
+                        <div class="info">
+                            <label>Équipe</label>
+                            <p>Fait avec ❤️ par la communauté Scriptorium.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../Controller/settings.js"></script>
+    <script src="../Controller/theme.js"></script>
+</body>
+</html>

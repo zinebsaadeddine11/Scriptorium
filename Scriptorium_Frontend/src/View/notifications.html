@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications - Scriptorium</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/Home.css">
+    <link rel="stylesheet" href="../CSS/Notifications.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="left-sidebar card">
+        <div class="brand">
+            <div class="logo">
+                <img src="/Scriptorium_Frontend/assets/logo.png" alt="Logo">
+            </div>
+            <div class="brand-title">
+                <h1>Scriptorium</h1>
+                <p>Connect • Share • Build</p>
+            </div>
+        </div>
+
+        <nav class="nav">
+            <a href="Home.html">🏠 Home</a>
+            <a href="./notifications.html" class="active">🔔 Notifications</a>
+            <a href="./signets.html">🔖 Signets</a>
+            <a href="./Profile.html">👤 Profile</a>
+            <a href="./Settings.html">⚙️ Paramètres</a>
+        </nav>
+
+        <button class="btn-primary" onclick=redirectHome()>↩︎ Retour</button>
+    </aside>
+
+    <!-- Main content -->
+    <main class="notifications-container">
+        <h2>🔔 Notifications</h2>
+
+        <div id="notifications-list">
+            <!-- Notifications injectées par JS -->
+        </div>
+    </main>
+    <aside class="right-sidebar" style="padding: 20px;">
+    
+    
+   <div class="trending-box">
+    <h3>Tendances <span><i class="fa-solid fa-gear"></i></span></h3>
+    
+    <div class="trend-item">
+        <small>Technologie</small>
+        <div class="hashtag-name">#Scriptorium2026</div>
+        <div class="post-count">2.5k posts</div>
+    </div>
+
+    <div class="trend-item">
+        <small>Développement</small>
+        <div class="hashtag-name">#NestJS_Mastery</div>
+        <div class="post-count">1.2k posts</div>
+    </div>
+
+    <div class="trend-item">
+        <small>Design</small>
+        <div class="hashtag-name">#Glassmorphism</div>
+        <div class="post-count">850 posts</div>
+    </div>
+</div>
+</aside>
+
+
+</div>
+
+<script src="../Controller/Notifications.js"></script>
+<script src="../Controller/theme.js"></script>
+
+</body>
+</html>

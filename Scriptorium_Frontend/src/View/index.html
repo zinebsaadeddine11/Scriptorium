@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scriptorium | Developer Social Network</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../CSS/index.css">
+
+</head>
+<body>
+
+<div class="mesh-gradient"></div>
+
+<!-- Navbar -->
+<nav class="flex justify-between items-center p-6 max-w-7xl mx-auto relative z-50">
+    <div class="text-xl font-extrabold tracking-tighter">SCRIPTORIUM<span class="text-cyan-400">.</span></div>
+    <div class="hidden md:flex space-x-8 text-sm font-medium opacity-80">
+        <a href="#hero" class="hover:opacity-100 transition">Home</a>
+        <a href="#features" class="hover:opacity-100 transition">Features</a>
+        <a href="#community" class="hover:opacity-100 transition">Community</a>
+        <a href="#contact" class="hover:opacity-100 transition">Contact</a>
+    </div>
+    <div class="flex space-x-3">
+        <a href="./login.html" class="px-5 py-2 text-sm bg-cyan-400 text-white font-bold rounded-full hover:bg-cyan-500 transition">Get Started</a>
+        <a href="./login.html" class="px-5 py-2 text-sm bento-card font-bold rounded-full hover:bg-cyan-400 hover:text-white transition">Sign In</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section id="hero" class="relative pt-20 pb-32 px-6 text-center">
+    <h1 class="text-6xl md:text-8xl font-extrabold mb-6"><span class="shimmer">Where Developers Connect.</span></h1>
+    <p class="text-gray-700 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+        Share your builds, learn from peers, and grow your developer network. Join the conversation where code meets community.
+    </p>
+    
+    <div class="flex gap-4 justify-center flex-wrap">
+        <button class="px-10 py-4 bg-cyan-400 text-white font-black rounded-2xl hover:shadow-lg transition-all">
+            <a href="./login.html">Join Scriptorium</a> 
+        </button>
+        <a href="#features" class="px-10 py-4 bg-cyan-100 text-cyan-800 font-bold rounded-2xl hover:shadow-lg transition">
+            Explore Features
+        </a>
+    </div>
+</section>
+
+<!-- Features -->
+<section id="features" class="max-w-7xl mx-auto px-6 pb-32 grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="bento-card rounded-3xl p-8 flex flex-col items-start hover:shadow-xl">
+        <div class="text-4xl mb-4">💬</div>
+        <h3 class="text-2xl font-bold mb-2">Share Your Journey</h3>
+        <p class="text-gray-600 mb-4">Post updates about your projects, share code snippets, and document your developer journey in real-time.</p>
+    </div>
+    <div class="bento-card rounded-3xl p-8 flex flex-col items-start hover:shadow-xl">
+        <div class="text-4xl mb-4">🚀</div>
+        <h3 class="text-2xl font-bold mb-2">Showcase Your Builds</h3>
+        <p class="text-gray-600 mb-4">Share your latest projects, get feedback from the community, and inspire other developers.</p>
+    </div>
+    <div class="bento-card rounded-3xl p-8 flex flex-col items-start hover:shadow-xl">
+        <div class="text-4xl mb-4">🤝</div>
+        <h3 class="text-2xl font-bold mb-2">Connect & Collaborate</h3>
+        <p class="text-gray-600 mb-4">Follow developers, engage in discussions, and build meaningful connections in the tech community.</p>
+    </div>
+</section>
+
+<!-- Community -->
+<section id="community" class="max-w-7xl mx-auto px-6 pb-32">
+    <h2 class="text-4xl font-bold mb-12 shimmer text-center">Why Developers Choose Scriptorium</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bento-card rounded-3xl p-8 flex flex-col items-start hover:shadow-xl">
+            <div class="text-4xl mb-4">📚</div>
+            <h3 class="text-2xl font-bold mb-2">Learn Together</h3>
+            <p class="text-gray-600 mb-4">Discover tutorials, tips, and experiences shared by developers at all levels. Learn from real-world builds and solutions.</p>
+        </div>
+        <div class="bento-card rounded-3xl p-8 flex flex-col items-start hover:shadow-xl">
+            <div class="text-4xl mb-4">💡</div>
+            <h3 class="text-2xl font-bold mb-2">Get Inspired</h3>
+            <p class="text-gray-600 mb-4">Explore innovative projects, creative solutions, and cutting-edge technologies from developers worldwide.</p>
+        </div>
+        <div class="bento-card rounded-3xl p-8 flex flex-col items-start hover:shadow-xl">
+            <div class="text-4xl mb-4">🌟</div>
+            <h3 class="text-2xl font-bold mb-2">Grow Your Network</h3>
+            <p class="text-gray-600 mb-4">Build your professional presence, follow industry leaders, and connect with like-minded developers.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="max-w-3xl mx-auto px-6 pb-32">
+    <h2 class="text-4xl font-bold mb-12 shimmer text-center">Get in Touch</h2>
+    <form class="bento-card rounded-3xl p-8 flex flex-col gap-4">
+        <input type="text" placeholder="Your Name" required class="border border-gray-300 rounded p-2">
+        <input type="email" placeholder="Your Email" required class="border border-gray-300 rounded p-2">
+        <textarea placeholder="Your Message" rows="4" required class="border border-gray-300 rounded p-2"></textarea>
+        <button class="px-6 py-2 border border-gray-300 rounded-full hover:bg-cyan-400 hover:text-white transition mt-4">Send Message</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer id="footer" class="text-center py-20 border-t border-gray-200">
+    <h4 class="text-xl font-bold mb-4">Join the Developer Community — Share Your Story Today</h4>
+    <a href="login.html" class="px-10 py-4 bg-cyan-400 text-white font-bold rounded-2xl hover:shadow-lg transition">Start Sharing</a>
+</footer>
+
+</body>
+</html>
